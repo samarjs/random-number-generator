@@ -67,11 +67,18 @@ python -m rng.cli int --min 1 --max 100 --seed 42
 
 ## Testing
 
+The project includes 10 automated tests covering:
+
+- Random integer generation and range validation
+- Random list generation and uniqueness
+- Seed-based reproducibility
+- Random string length
+- Additional generator and CLI behaviour
+
 Run the complete test suite with:
 
 ```bash
 pytest -v
-```
 
 ## Project Structure
 
